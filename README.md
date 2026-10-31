@@ -89,7 +89,7 @@ I like being close to the hard parts: understanding a technical product deeply, 
 ### 📬 Connect With Me
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/rohan-kumar-1a60b7314/">
+  <a href="https://www.linkedin.com/in/rohan-kr/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/ROHANKUMAR77238">
