@@ -1,6 +1,8 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+Rohan+Kumar+%F0%9F%91%8B;GTM+Engineer+%40+Melp;Web3+%C3%97+Agentic+AI+%C3%97+Developer+Experience;Building+across+10%2B+blockchain+ecosystems" alt="Animated introduction" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:0EA5E9,100:F97316&height=180&section=header&text=Rohan%20Kumar&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=GTM%20Engineer%20%40%20Melp%20%7C%20Web3%20%7C%20Agentic%20AI&descAlignY=62&descSize=17" alt="Rohan Kumar profile banner" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Turning+technical+products+into+adopted+products;GTM+Engineering+%C3%97+Developer+Experience;Web3+%C3%97+Agentic+AI+%C3%97+Data+Infrastructure;Building+across+10%2B+blockchain+ecosystems" alt="Animated introduction" />
 
   <img src="https://komarev.com/ghpvc/?username=rohan911438&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views" />
 
@@ -16,14 +18,31 @@
 
 ### 👋 About Me
 
-I am a product-focused **GTM Engineer at [Melp](https://melp.us/)**, helping turn ambitious technical products into clear, useful, and adopted experiences. My work sits at the intersection of engineering, developer relations, product storytelling, and go-to-market execution.
+I am a product-focused **GTM Engineer at [melp.us](https://melp.us/)**, helping turn ambitious technical products into clear, useful, and adopted experiences. I work at the intersection of engineering, developer relations, product storytelling, and go-to-market execution.
 
 I have built and shipped across **10+ blockchain ecosystems**, worked with data platforms including **Hydra** and **TigerGraph**, and enjoy translating complex infrastructure into tools and workflows that people can actually use. I am especially interested in agentic AI, DeFi, cross-chain systems, graph data, and developer-first products.
 
 <div align="center">
   <img src="https://img.shields.io/badge/10%2B-Blockchain%20Ecosystems-0EA5E9?style=for-the-badge" alt="10 plus blockchain ecosystems" />
-  <img src="https://img.shields.io/badge/GTM%20%40-Melp-7C3AED?style=for-the-badge" alt="GTM Engineer at Melp" />
+  <img src="https://img.shields.io/badge/GTM%20Engineer%20%40-melp.us-7C3AED?style=for-the-badge" alt="GTM Engineer at melp.us" />
   <img src="https://img.shields.io/badge/Data%20Platforms-Hydra%20%7C%20TigerGraph-F97316?style=for-the-badge" alt="Hydra and TigerGraph data platforms" />
+</div>
+
+---
+
+### ⚡ What I Am Building Toward
+
+```text
+technical depth  +  product clarity  +  distribution  =  useful adoption
+```
+
+- **At melp.us:** connecting product, engineering, community, and GTM into one feedback loop.
+- **In Web3:** making on-chain systems easier to understand, integrate, and use.
+- **In AI:** exploring agents that can reason, coordinate, and act across real workflows.
+- **In open source:** sharing practical tools, experiments, and learning in public.
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=18&pause=1500&color=F97316&center=true&vCenter=true&width=700&lines=Build+with+curiosity.;Ship+with+clarity.;Learn+in+public." alt="Animated principles" />
 </div>
 
 ---

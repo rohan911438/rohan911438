@@ -1,351 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rohan Kumar - GitHub Profile Preview</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
-            line-height: 1.5;
-            color: #24292f;
-            background-color: #ffffff;
-            margin: 0;
-            padding: 20px;
-            max-width: 1012px;
-            margin: 0 auto;
-        }
-        
-        .dark-theme {
-            background-color: #0d1117;
-            color: #f0f6fc;
-        }
-        
-        h1, h2, h3 {
-            margin-top: 24px;
-            margin-bottom: 16px;
-            font-weight: 600;
-            line-height: 1.25;
-        }
-        
-        h1 { font-size: 2em; border-bottom: 1px solid #21262d; padding-bottom: 10px; }
-        h2 { font-size: 1.5em; border-bottom: 1px solid #21262d; padding-bottom: 8px; }
-        h3 { font-size: 1.25em; }
-        
-        img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 6px;
-        }
-        
-        .center {
-            text-align: center;
-        }
-        
-        blockquote {
-            padding: 0 1em;
-            color: #656d76;
-            border-left: 0.25em solid #d0d7de;
-            margin: 0 0 16px 0;
-        }
-        
-        ul {
-            padding-left: 2em;
-        }
-        
-        li {
-            margin-bottom: 4px;
-        }
-        
-        a {
-            color: #0969da;
-            text-decoration: none;
-        }
-        
-        a:hover {
-            text-decoration: underline;
-        }
-        
-        .badge {
-            display: inline-block;
-            margin: 2px;
-        }
-        
-        .section {
-            margin-bottom: 32px;
-        }
-        
-        hr {
-            height: 0.25em;
-            padding: 0;
-            margin: 24px 0;
-            background-color: #d0d7de;
-            border: 0;
-        }
-        
-        .profile-stats {
-            background: #f6f8fa;
-            padding: 16px;
-            border-radius: 6px;
-            border: 1px solid #d0d7de;
-            margin: 16px 0;
-        }
-        
-        .preview-note {
-            background: #fff3cd;
-            border: 1px solid #ffeaa7;
-            border-radius: 6px;
-            padding: 16px;
-            margin: 16px 0;
-            color: #856404;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohan Kumar | GitHub README Preview</title>
+  <style>
+    :root { --ink:#f8fafc; --muted:#a8b6c8; --panel:rgba(15,23,42,.78); --line:rgba(148,163,184,.22); --cyan:#38bdf8; --orange:#fb923c; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:#07111f; font:16px/1.65 "Segoe UI", sans-serif; }
+    main { max-width:1080px; margin:auto; padding:24px; }
+    .hero { position:relative; overflow:hidden; padding:56px 28px 44px; text-align:center; border:1px solid var(--line); background:radial-gradient(circle at 18% 0%, #164e63, transparent 38%), radial-gradient(circle at 90% 20%, #7c2d12, transparent 32%), var(--panel); }
+    .hero:after { content:""; position:absolute; inset:auto -10% -55% -10%; height:180px; background:linear-gradient(90deg, transparent, rgba(56,189,248,.22), transparent); transform:rotate(-5deg); animation:scan 7s linear infinite; }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,4.2rem); letter-spacing:.02em; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; font-weight:700; letter-spacing:.16em; font-size:.78rem; }
+    .typing { color:#dbeafe; font-size:1.12rem; min-height:2em; }
+    .typing span { animation:blink 1.1s steps(2) infinite; color:var(--orange); }
+    .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:9px; margin-top:24px; }
+    .chip { padding:7px 12px; border:1px solid var(--line); border-radius:999px; color:#dbeafe; background:rgba(30,41,59,.66); }
+    section { margin-top:22px; padding:26px 28px; border:1px solid var(--line); background:rgba(15,23,42,.62); animation:rise .7s both; }
+    h2 { margin:0 0 14px; color:var(--cyan); font-size:1.25rem; }
+    p { color:var(--muted); }
+    strong { color:var(--ink); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; }
+    .card { padding:16px; border-left:3px solid var(--orange); background:rgba(30,41,59,.5); }
+    .stats { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+    .stats img { max-width:100%; height:auto; }
+    .links a { color:var(--cyan); margin-right:18px; }
+    footer { padding:30px 0 12px; text-align:center; color:var(--muted); }
+    @keyframes scan { from { transform:translateX(-20%) rotate(-5deg); } to { transform:translateX(20%) rotate(-5deg); } }
+    @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+    @keyframes blink { 50% { opacity:0; } }
+    @media (max-width:600px) { main { padding:12px; } section { padding:20px; } .hero { padding:42px 18px 34px; } }
+  </style>
 </head>
 <body>
-    <div class="preview-note">
-        <strong>📋 GitHub Profile README Preview</strong><br>
-        This is how your README will look on your GitHub profile page. The dynamic elements (like live GitHub stats) will be fully functional when uploaded to GitHub.
-    </div>
-
-    <div class="center">
-        <h1>Hi there! 👋 I'm Rohan Kumar</h1>
-        
-        <div style="margin: 20px 0;">
-            <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Machine+Learning+Engineer;Data+Science+Enthusiast;Python+Developer;AI+Researcher;Problem+Solver" alt="Typing SVG" />
-        </div>
-
-        <div style="margin: 20px 0;">
-            <img src="https://github-readme-stats.vercel.app/api?username=rohan911438&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>🚀 About Me</h2>
-        
-        <blockquote>
-            <em>"I enjoy bringing ideas to life through code. I'm curious, detail-oriented, and always learning new things."</em>
-        </blockquote>
-
-        <ul>
-            <li>� <strong>Primary Language:</strong> <strong>Python</strong> (My go-to for everything!)</li>
-            <li>�🔭 I'm currently working on <strong>Advanced Machine Learning & AI Projects</strong></li>
-            <li>🌱 I'm currently learning <strong>Large Language Models & Generative AI</strong></li>
-            <li>👯 I'm looking to collaborate on <strong>Python-based ML/AI Projects</strong></li>
-            <li>🤔 I'm looking for help with <strong>Scaling ML Models in Production</strong></li>
-            <li>💬 Ask me about <strong>Python, Machine Learning, Data Science, or AI</strong></li>
-            <li>📫 How to reach me: <strong>123131rkorohan@gmail.com</strong></li>
-            <li>📍 Location: <strong>India</strong> 🇮🇳</li>
-            <li>💻 <strong>Total Commits:</strong> <strong>128+ and counting!</strong></li>
-            <li>⚡ Fun fact: <strong>I can turn any problem into a Python solution!</strong></li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>🛠️ Technologies & Tools</h2>
-        
-        <div class="center">
-            <h3>Programming Languages</h3>
-            <div>
-                <img class="badge" src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-                <img class="badge" src="https://img.shields.io/badge/-R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-                <img class="badge" src="https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-                <img class="badge" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-            </div>
-
-            <h3>Machine Learning & AI</h3>
-            <div>
-                <img class="badge" src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-                <img class="badge" src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-                <img class="badge" src="https://img.shields.io/badge/-Scikit%20Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit Learn" />
-                <img class="badge" src="https://img.shields.io/badge/-Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
-            </div>
-
-            <h3>Data Science & Analytics</h3>
-            <div>
-                <img class="badge" src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-                <img class="badge" src="https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-                <img class="badge" src="https://img.shields.io/badge/-Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-                <img class="badge" src="https://img.shields.io/badge/-Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
-            </div>
-
-            <h3>MLOps & Cloud</h3>
-            <div>
-                <img class="badge" src="https://img.shields.io/badge/-MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-                <img class="badge" src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-                <img class="badge" src="https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-                <img class="badge" src="https://img.shields.io/badge/-DagsHub-2D7D32?style=for-the-badge&logoColor=white" alt="DagsHub" />
-            </div>
-
-            <h3>Tools & Platforms</h3>
-            <div>
-                <img class="badge" src="https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-                <img class="badge" src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-                <img class="badge" src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-                <img class="badge" src="https://img.shields.io/badge/-VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-            </div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>📊 GitHub Analytics</h2>
-        
-        <div class="center">
-            <div style="margin: 20px 0;">
-                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohan911438&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-            </div>
-            
-            <div style="margin: 20px 0;">
-                <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohan911438&theme=radical&hide_border=true" alt="GitHub Streak" />
-            </div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>🏆 GitHub Trophies</h2>
-        
-        <div class="center">
-            <img src="https://github-profile-trophy.vercel.app/?username=rohan911438&theme=radical&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>🔥 Top Featured Projects</h2>
-        
-        <h3>🤖 Advanced AI & Machine Learning</h3>
-        <div class="center">
-            <div style="margin: 20px 0;">
-                <a href="https://github.com/rohan911438/Student-Performance-Prediction">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Student-Performance-Prediction&theme=radical&hide_border=true" alt="Student Performance Prediction" />
-                </a>
-                <a href="https://github.com/rohan911438/Jarvis-voice-assistant">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Jarvis-voice-assistant&theme=radical&hide_border=true" alt="Jarvis Voice Assistant" />
-                </a>
-            </div>
-            
-            <div style="margin: 20px 0;">
-                <a href="https://github.com/rohan911438/MLFLOW-WINE-QUALITY-PREDICTION">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=MLFLOW-WINE-QUALITY-PREDICTION&theme=radical&hide_border=true" alt="MLflow Wine Quality" />
-                </a>
-                <a href="https://github.com/rohan911438/ANN-churn-prediction">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=ANN-churn-prediction&theme=radical&hide_border=true" alt="ANN Churn Prediction" />
-                </a>
-            </div>
-        </div>
-
-        <h3>📊 Data Science & Analytics</h3>
-        <div class="center">
-            <div style="margin: 20px 0;">
-                <a href="https://github.com/rohan911438/Stock-price-prediction">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Stock-price-prediction&theme=radical&hide_border=true" alt="Stock Price Prediction" />
-                </a>
-                <a href="https://github.com/rohan911438/Sentiment-Analysis">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Sentiment-Analysis&theme=radical&hide_border=true" alt="Sentiment Analysis" />
-                </a>
-            </div>
-            
-            <div style="margin: 20px 0;">
-                <a href="https://github.com/rohan911438/Image-Classfication">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Image-Classfication&theme=radical&hide_border=true" alt="Image Classification" />
-                </a>
-                <a href="https://github.com/rohan911438/Diwali-Sales-EDA">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=Diwali-Sales-EDA&theme=radical&hide_border=true" alt="Diwali Sales EDA" />
-                </a>
-            </div>
-        </div>
-
-        <h3>🚀 Innovation & Technology</h3>
-        <div class="center">
-            <div style="margin: 20px 0;">
-                <a href="https://github.com/rohan911438/BLACKWEB">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=BLACKWEB&theme=radical&hide_border=true" alt="BLACKWEB Blockchain" />
-                </a>
-                <a href="https://github.com/rohan911438/karam-smart-file-agent">
-                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohan911438&repo=karam-smart-file-agent&theme=radical&hide_border=true" alt="Smart File Agent" />
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>🌐 Connect with Me</h2>
-        
-        <div class="center">
-            <a href="https://www.linkedin.com/in/rohan-kumar-1a60b7314/">
-                <img class="badge" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-            </a>
-            <a href="https://x.com/ROHANKUMAR77238">
-                <img class="badge" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-            </a>
-            <a href="https://www.instagram.com/rohan_kr.io">
-                <img class="badge" src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-            </a>
-            <a href="https://github.com/rohan911438">
-                <img class="badge" src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-            </a>
-            <a href="mailto:rohankumar77238@gmail.com">
-                <img class="badge" src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-            </a>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>💼 Project Highlights</h2>
-        
-        <h3>🎯 Machine Learning Projects</h3>
-        <ul>
-            <li><strong>🎓 Student Performance Prediction</strong> - End-to-end ML pipeline analyzing student data with feature engineering and predictive modeling</li>
-            <li><strong>🍷 Wine Quality Prediction</strong> - MLflow experiment tracking with ElasticNet regression and DAGShub integration</li>
-            <li><strong>📊 Customer Churn Prediction</strong> - ANN-based churn prediction with advanced preprocessing and deployment tools</li>
-            <li><strong>🔄 Churn Analysis</strong> - Comprehensive Jupyter notebook analysis for customer retention insights</li>
-        </ul>
-
-        <h3>🛠️ Technical Skills Demonstrated</h3>
-        <ul>
-            <li><strong>Data Ingestion & Preprocessing</strong> - Clean, transform, and prepare datasets for ML models</li>
-            <li><strong>Model Development</strong> - Build and optimize various ML algorithms (Linear Regression, Neural Networks, etc.)</li>
-            <li><strong>MLOps Integration</strong> - Implement MLflow for experiment tracking and model versioning</li>
-            <li><strong>End-to-End Pipelines</strong> - Create complete ML workflows from data to deployment</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>🎯 Current Goals</h2>
-        
-        <ul>
-            <li>🔍 Exploring <strong>Large Language Models</strong> and <strong>Generative AI</strong></li>
-            <li>🌟 Contributing to <strong>Open Source ML/AI Projects</strong></li>
-            <li>📚 Learning <strong>Advanced MLOps</strong> and <strong>Model Deployment at Scale</strong></li>
-            <li>🤝 Building connections in the <strong>AI/ML Community</strong></li>
-            <li>🚀 Working towards <strong>AI Research</strong> and <strong>Innovation</strong></li>
-        </ul>
-    </div>
-
-    <div class="section profile-stats">
-        <div class="center">
-            <strong>🐍 Python Expert | 💻 128+ Commits | 🏆 19+ Repositories | ⭐ Growing Impact | 👥 Active Community Member</strong>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>📝 Latest Interests</h2>
-        
-        <ul>
-            <li>🧠 <strong>Neural Networks</strong> and <strong>Deep Learning</strong> architectures</li>
-            <li>📊 <strong>Data Science</strong> methodologies and best practices</li>
-            <li>🔄 <strong>MLOps</strong> and production-ready ML systems</li>
-            <li>🎯 <strong>Predictive Analytics</strong> across various domains</li>
-            <li>🌟 <strong>AI Ethics</strong> and responsible AI development</li>
-        </ul>
-    </div>
-
-    <hr />
-
-    <div class="center">
-        <img src="https://komarev.com/ghpvc/?username=rohan911438&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
-        
-        <h3>🧠 "In God we trust. All others must bring data." - W. Edwards Deming</h3>
-        <p><em>Thanks for visiting! Let's build the future with AI! 🚀</em></p>
-    </div>
-
+  <main>
+    <header class="hero">
+      <div class="eyebrow">GTM Engineer @ melp.us</div>
+      <h1>Rohan Kumar</h1>
+      <div class="typing">Turning technical products into adopted products <span>_</span></div>
+      <div class="chips"><span class="chip">Web3</span><span class="chip">Agentic AI</span><span class="chip">Developer Experience</span><span class="chip">10+ blockchain ecosystems</span></div>
+    </header>
+    <section><h2>About me</h2><p>I work where engineering, developer relations, product storytelling, and go-to-market execution meet. I enjoy turning complex infrastructure into useful products, workflows, and stories.</p><p>My current interests include agentic AI, DeFi, cross-chain systems, graph data, and developer-first products.</p></section>
+    <section><h2>What I am building toward</h2><div class="grid"><div class="card"><strong>GTM engineering</strong><br>Connecting product, engineering, community, and distribution.</div><div class="card"><strong>On-chain UX</strong><br>Making Web3 systems easier to understand and integrate.</div><div class="card"><strong>Agentic workflows</strong><br>Exploring agents that can reason, coordinate, and act.</div><div class="card"><strong>Open source</strong><br>Sharing practical tools, experiments, and learning in public.</div></div></section>
+    <section><h2>Live GitHub signals</h2><div class="stats"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohan911438&theme=github_dark" alt="GitHub stats"><img src="https://github-readme-streak-stats.herokuapp.com/?user=rohan911438&theme=dark&hide_border=true" alt="GitHub streak"></div></section>
+    <section class="links"><h2>Connect</h2><a href="https://www.linkedin.com/in/rohan-kumar-1a60b7314/">LinkedIn</a><a href="https://x.com/ROHANKUMAR77238">X</a><a href="mailto:123131rkorohan@gmail.com">Email</a></section>
+    <footer><img src="https://komarev.com/ghpvc/?username=rohan911438&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square" alt="Profile views"></footer>
+  </main>
 </body>
 </html>
