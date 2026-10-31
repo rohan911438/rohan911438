@@ -1,19 +1,29 @@
-# Rohan Kumar
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=rohan911438&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+Rohan+Kumar+%F0%9F%91%8B;GTM+Engineer+%40+Melp;Web3+%C3%97+Agentic+AI+%C3%97+Developer+Experience;Building+across+10%2B+blockchain+ecosystems" alt="Animated introduction" />
 
-**Product-focused Web3 engineer building agentic AI, DeFi rails, and developer tooling.**
+  <img src="https://komarev.com/ghpvc/?username=rohan911438&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Web3-Builder-111827?style=for-the-badge&logo=ethereum&logoColor=white" alt="Web3 Builder" />
-  <img src="https://img.shields.io/badge/AI-Agents-0F766E?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/DeFi-Protocol%20Tooling-1D4ED8?style=for-the-badge&logo=uniswap&logoColor=white" alt="DeFi" />
-</p>
+  <p>
+    <img src="https://img.shields.io/badge/Web3-Builder-111827?style=for-the-badge&logo=ethereum&logoColor=white" alt="Web3 Builder" />
+    <img src="https://img.shields.io/badge/AI-Agents-0F766E?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
+    <img src="https://img.shields.io/badge/GTM-Engineer-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="GTM Engineer" />
+  </p>
 
-I am a product-focused Web3 engineer specializing in agentic AI systems, cross-chain payment rails, on-chain escrow, and developer-first tooling. I prioritize shipping reliable, auditable systems that are easy to demo and maintain.
+</div>
 
+---
+
+### 👋 About Me
+
+I am a product-focused **GTM Engineer at [Melp](https://melp.us/)**, helping turn ambitious technical products into clear, useful, and adopted experiences. My work sits at the intersection of engineering, developer relations, product storytelling, and go-to-market execution.
+
+I have built and shipped across **10+ blockchain ecosystems**, worked with data platforms including **Hydra** and **TigerGraph**, and enjoy translating complex infrastructure into tools and workflows that people can actually use. I am especially interested in agentic AI, DeFi, cross-chain systems, graph data, and developer-first products.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/10%2B-Blockchain%20Ecosystems-0EA5E9?style=for-the-badge" alt="10 plus blockchain ecosystems" />
+  <img src="https://img.shields.io/badge/GTM%20%40-Melp-7C3AED?style=for-the-badge" alt="GTM Engineer at Melp" />
+  <img src="https://img.shields.io/badge/Data%20Platforms-Hydra%20%7C%20TigerGraph-F97316?style=for-the-badge" alt="Hydra and TigerGraph data platforms" />
 </div>
 
 ---
@@ -22,6 +32,8 @@ I am a product-focused Web3 engineer specializing in agentic AI systems, cross-c
 - **Agentic AI** that integrates decision-making with on-chain execution.
 - **DeFi products** with practical UX and production-quality integrations.
 - **Developer tooling** and protocol utilities that reduce friction and accelerate adoption.
+- **GTM engineering** that connects product, community, and technical storytelling.
+- **Graph and data infrastructure** for understanding complex relationships and ecosystems.
 - **Open-source initiatives** designed for longevity and real-world use.
 
 ---
@@ -46,9 +58,8 @@ I am a product-focused Web3 engineer specializing in agentic AI systems, cross-c
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohan911438&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohan911438&theme=radical&hide_border=true" alt="GitHub Streak" />
 </div>
-
-
 
 <br/>
 
@@ -58,6 +69,10 @@ I am a product-focused Web3 engineer specializing in agentic AI systems, cross-c
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohan911438&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" alt="Contribution Graph" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/rohan911438/rohan911438/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 </div>
 
 ---
