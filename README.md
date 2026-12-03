@@ -1,8 +1,17 @@
 <h1>Rohan Kumar</h1>
 
-**Web3 builder, developer-ecosystem and go-to-market engineer. Kolkata, India.**
+**AI Engineer and GTM and Growth Engineer, building at the intersection of agentic AI, Web3 and developer ecosystems. Kolkata, India.**
 
-I build blockchain and agentic-AI products, and I help technical products find their users. Currently Community Relations Manager at Builder Base and Blockchain Lead at GDG on Campus GCECT. I have built across 10+ ecosystems and won 11+ hackathons.
+![Profile views](https://komarev.com/ghpvc/?username=rohan911438&label=PROFILE%20VIEWS&color=000000&style=for-the-badge)
+
+I design and ship agentic-AI and blockchain products, and I take technical products to market. On the engineering side I build autonomous agents, agent-memory and verification layers, GraphRAG pipelines and onchain systems across 10+ ecosystems, including Solana, Ethereum, Stellar, NEAR and Sui. On the growth side I run developer relations, community and go-to-market programs that turn complex infrastructure into adopted products.
+
+**What I do**
+- **AI engineering:** agent architectures, retrieval and knowledge graphs, evaluation and reliability audits, and tool-using agents that settle payments onchain.
+- **Go-to-market and growth:** positioning and messaging, outbound and lead generation, technical content, developer advocacy and ecosystem partnerships.
+- **Developer ecosystems:** community and event programs that connect builders, founders and protocols.
+
+Currently Community Relations Manager (APAC) at Builder Base and Blockchain Lead at GDG on Campus. 11+ hackathon wins.
 
 [LinkedIn](https://www.linkedin.com/in/rohann-kr/) · [X](https://x.com/Roan0i) · [DEV](https://dev.to/roan911) · [Email](mailto:123131rkorohan@gmail.com)
 
@@ -13,13 +22,13 @@ I build blockchain and agentic-AI products, and I help technical products find t
 | Role | Organization | Period |
 | :--- | :--- | :--- |
 | Community Relations Manager (APAC) | Builder Base | Jul 2026 - Present |
-| Blockchain Lead | GDG on Campus GCECT | Jul 2026 - Present |
+| Blockchain Lead | GDG on Campus | Jul 2026 - Present |
 | GTM Engineer | MelpApp, Inc. | Sep 2026 - Nov 2026 |
 | Developer Advocate | HackQuest | Mar 2026 - Sep 2026 |
 | Growth Intern | CyreneAI | Feb 2026 - Apr 2026 |
 | Ambassador | Stellar Development Foundation | Nov 2025 - Mar 2026 |
 | Kolkata Lead | Builder Base | Nov 2025 - Jun 2026 |
-| Co-Mentor, AI/ML | GDG on Campus GCECT | Sep 2025 - Jul 2026 |
+| Co-Mentor, AI/ML | GDG on Campus | Sep 2025 - Jul 2026 |
 | Data Analyst Intern | Zidio Development | Sep 2025 - Nov 2025 |
 | Campus Ambassador | Repository | Jun 2025 - Nov 2025 |
 | Data Science and Analytics Intern | Vital Skills | Jun 2025 |
@@ -109,7 +118,7 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 # Community
 
 - Builder Base: Community Relations Manager (APAC), previously Kolkata Lead
-- GDG on Campus GCECT: Blockchain Lead
+- GDG on Campus: Blockchain Lead
 - ETH Kolkata: core team
 - Stellar Development Foundation: India Ambassador (2025-26)
 - HackQuest: Developer Advocate
