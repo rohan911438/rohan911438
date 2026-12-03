@@ -55,6 +55,47 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
 ---
 
+# Writing
+
+45 technical articles on [DEV](https://dev.to/roan911), covering Solana, Stellar, agentic AI and Web3 infrastructure.
+
+## Build write-ups
+
+- [NUNDINA: Building the Pricing, Queue and Risk-Transfer Engine for Gated Private Credit on Solana](https://dev.to/roan911/nundina-building-the-pricing-queue-and-risk-transfer-engine-for-gated-private-credit-on-solana-4l71)
+- [Five things to fix first in the Delphi Agent Arena: what an autonomous agent couldn't do](https://dev.to/roan911/five-things-to-fix-first-in-the-delphi-agent-arena-what-an-autonomous-agent-couldnt-do-2jd6)
+- [Your AI agent remembers everything. Can it prove any of it?](https://dev.to/roan911/your-ai-agent-remembers-everything-can-it-prove-any-of-it-51og)
+- [Building an Agentic Fraud Investigation Agent with TigerGraph](https://dev.to/roan911/building-an-agentic-fraud-investigation-agent-with-tigergraph-aec)
+- [Building the Agentic Economy on Stellar: Why We Created Hypha Protocol and Mycelium](https://dev.to/roan911/building-the-agentic-economy-on-stellar-why-we-created-hypha-protocol-and-mycelium-1ok8)
+- [Building Sentinel AI: Honest Feedback from a Builder After Shipping a Full Multi-Agent Smart Account Application](https://dev.to/roan911/building-sentinel-ai-my-journey-through-the-metamask-smart-accounts-x-1shot-api-x-venice-ai-dev-376d)
+- [Building on Injective EVM: A Builder's Honest Take](https://dev.to/roan911/building-on-injective-evm-a-builders-honest-take-1l5)
+
+## Stellar and payments
+
+- [Why Stellar Is Structurally Aligned With Stablecoin Infrastructure](https://dev.to/roan911/why-stellar-is-structurally-aligned-with-stablecoin-infrastructure-9jn)
+- [Machine-to-Machine Payments: Why Stellar Is the Settlement Layer for the Autonomous Economy](https://dev.to/roan911/machine-to-machine-payments-why-stellar-is-the-settlement-layer-for-the-autonomous-economy-53al)
+- [Path Payments: Stellar's Most Underrated Innovation](https://dev.to/roan911/path-payments-stellars-most-underrated-innovation-3ddo)
+- [Stellar's Role in the Tokenized Real-World Assets (RWA) Boom](https://dev.to/roan911/stellars-role-in-the-tokenized-real-world-assets-rwa-boom-7op)
+- [Why Predictable Fees Matter More Than Low Fees in Production Finance](https://dev.to/roan911/why-predictable-fees-matter-more-than-low-fees-in-production-finance-10c1)
+- [The Internet Got HTTP. AI Agents Need x402. PayRam Is Building That.](https://dev.to/roan911/the-internet-got-http-ai-agents-need-x402-payram-is-building-that-4fe4)
+
+## Infrastructure and research
+
+- [Privacy Without Anonymity: Why ZK-Enabled Programmable Payments Will Define Blockchain's Next Era](https://dev.to/roan911/privacy-without-anonymity-why-zk-enabled-programmable-payments-will-define-blockchains-next-era-49fk)
+- [Why Settlement Layers Will Outlast Smart Contract Platforms: The Case for Stellar](https://dev.to/roan911/why-settlement-layers-will-outlast-smart-contract-platforms-the-case-for-stellar-16l3)
+- [Why Compliance-Native Blockchains Will Outlive "DeFi-Only" Chains](https://dev.to/roan911/why-compliance-native-blockchains-will-outlive-defi-only-chains-the-regulatory-reckoning-39lf)
+- [Why GPU Marketplaces Fail Production Workloads, and What Infrastructure-First Actually Means](https://dev.to/roan911/why-gpu-marketplaces-fail-production-workloads-and-what-infrastructure-first-actually-means-5hle)
+- [Vara.eth: Bringing Web2 UX to Web3 Without Compromising Trust](https://dev.to/roan911/varaeth-bringing-web2-ux-to-web3-without-compromising-trust-1eh0)
+- [The Hidden Winner of the 2026 FIFA World Cup: Prediction Markets](https://dev.to/roan911/the-hidden-winner-of-the-2026-fifa-world-cup-prediction-markets-3cfc)
+
+## Learning journeys
+
+- [From Confusion to Running My First Bittensor Miner (HackQuest Co-Learning Camp #21)](https://dev.to/roan911/from-confusion-to-running-my-first-bittensor-miner-my-learning-journey-through-hackquest-2307)
+- [My Journey Learning Arbitrum Stylus Through HackQuest Co-Learning Camp](https://dev.to/roan911/my-journey-learning-arbitrum-stylus-through-hackquest-co-learning-camp-19eb)
+
+[Read all 45 articles on DEV](https://dev.to/roan911)
+
+---
+
 # Community
 
 - Builder Base: Community Relations Manager (APAC), previously Kolkata Lead
