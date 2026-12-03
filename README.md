@@ -34,22 +34,22 @@ I build blockchain and agentic-AI products, and I help technical products find t
 
 # Selected projects
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [NUNDINA Finance](https://github.com/Srizdebnath/nundina) | Pricing, queue and risk-transfer engine for gated private credit on Solana | Rust, Anchor, Next.js |
-| [Engram](https://github.com/rohan911438/Engram) | Git for agent memory | TypeScript, Sui |
-| [Metronome](https://github.com/rohan911438/Metronome) | Fully onchain frequent batch auction exchange | TypeScript, Monad |
-| [Meridian](https://github.com/rohan911438/Meridian) | User-owned market maker for real-world assets on Base | TypeScript, Base |
-| [Backed](https://github.com/rohan911438/Backed) | Proof of backing for NEAR protocols | Rust, NEAR |
-| [Heldproof](https://github.com/rohan911438/Heldproof) | Proof layer for outbound agencies: client-verified meetings, evidence-backed invoices | TypeScript |
-| [Agent-Market](https://github.com/rohan911438/Agent-Market) | x402-native marketplace for AI financial-intelligence APIs, settled on Algorand | TypeScript, Algorand |
-| [FanPass](https://github.com/rohan911438/FanPass) | AI-powered trust network for peer-to-peer ticket resale | TypeScript |
-| [Shors-Reach](https://github.com/rohan911438/Shors-Reach) | Key-level quantum-exposure scanner for Bitcoin and 7 EVM chains | JavaScript |
-| [HHGOA_26](https://github.com/rohan911438/HHGOA_26) | AI fraud investigation with TigerGraph, GraphRAG and case memory | Python |
-| [Hydra-Context-OS](https://github.com/rohan911438/Hydra-Context-OS) | Benchmarking HydraDB fast mode against thinking mode | Python |
-| [Indenture](https://github.com/rohan911438/Indenture) | Compliance-enforced, AI-managed investment fund on Hedera | JavaScript |
-| [A2A-Protocol](https://github.com/rohan911438/A2A-Protocol) | Autonomous agents that negotiate, transact and execute on-chain | JavaScript |
-| [TradeMind-AI](https://github.com/rohan911438/TradeMind-AI) | AI market intelligence and risk-aware paper trading platform | Python, FastAPI, Docker |
+| Project | What it does | Stack | Live |
+| :--- | :--- | :--- | :--- |
+| [NUNDINA Finance](https://github.com/Srizdebnath/nundina) | Pricing, queue and risk-transfer engine for gated private credit on Solana | Rust, Anchor, Next.js | [nundina.xyz](https://nundina.xyz) |
+| [Engram](https://github.com/rohan911438/Engram) | Git for agent memory | TypeScript, Sui | [engram-blond.vercel.app](https://engram-blond.vercel.app) |
+| [Metronome](https://github.com/rohan911438/Metronome) | Fully onchain frequent batch auction exchange | TypeScript, Monad | [metronome-weld.vercel.app](https://metronome-weld.vercel.app) |
+| [Meridian](https://github.com/rohan911438/Meridian) | User-owned market maker for real-world assets on Base | TypeScript, Base | [meridian-iota-peach.vercel.app](https://meridian-iota-peach.vercel.app) |
+| [Backed](https://github.com/rohan911438/Backed) | Proof of backing for NEAR protocols | Rust, NEAR | [backed-near.vercel.app](https://backed-near.vercel.app) |
+| [Heldproof](https://github.com/rohan911438/Heldproof) | Proof layer for outbound agencies: client-verified meetings, evidence-backed invoices | TypeScript | [heldproof.vercel.app](https://heldproof.vercel.app) |
+| [Agent-Market](https://github.com/rohan911438/Agent-Market) | x402-native marketplace for AI financial-intelligence APIs, settled on Algorand | TypeScript, Algorand | [agentmarket-web.vercel.app](https://agentmarket-web.vercel.app) |
+| [FanPass](https://github.com/rohan911438/FanPass) | AI-powered trust network for peer-to-peer ticket resale | TypeScript | [fanpass-web-six.vercel.app](https://fanpass-web-six.vercel.app) |
+| [Shors-Reach](https://github.com/rohan911438/Shors-Reach) | Key-level quantum-exposure scanner for Bitcoin and 7 EVM chains | JavaScript | [shors-reach.vercel.app](https://shors-reach.vercel.app) |
+| [HHGOA_26](https://github.com/rohan911438/HHGOA_26) | AI fraud investigation with TigerGraph, GraphRAG and case memory | Python | [hhgoa-fraud-frontend.vercel.app](https://hhgoa-fraud-frontend.vercel.app) |
+| [Hydra-Context-OS](https://github.com/rohan911438/Hydra-Context-OS) | Benchmarking HydraDB fast mode against thinking mode | Python | - |
+| [Indenture](https://github.com/rohan911438/Indenture) | Compliance-enforced, AI-managed investment fund on Hedera | JavaScript | [indenturee.vercel.app](https://indenturee.vercel.app) |
+| [A2A-Protocol](https://github.com/rohan911438/A2A-Protocol) | Autonomous agents that negotiate, transact and execute on-chain | JavaScript | [a2aprotocol.netlify.app](https://a2aprotocol.netlify.app) |
+| [TradeMind-AI](https://github.com/rohan911438/TradeMind-AI) | AI market intelligence and risk-aware paper trading platform | Python, FastAPI, Docker | - |
 
 More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
