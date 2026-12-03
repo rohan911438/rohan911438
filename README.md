@@ -26,18 +26,11 @@ Currently Community Relations Manager (APAC) at Builder Base and Blockchain Lead
 | GTM Engineer | MelpApp, Inc. | Sep 2026 - Nov 2026 |
 | Developer Advocate | HackQuest | Mar 2026 - Sep 2026 |
 | Growth Intern | CyreneAI | Feb 2026 - Apr 2026 |
-| Ambassador | Stellar Development Foundation | Nov 2025 - Mar 2026 |
-| Kolkata Lead | Builder Base | Nov 2025 - Jun 2026 |
-| Co-Mentor, AI/ML | GDG on Campus | Sep 2025 - Jul 2026 |
-| Data Analyst Intern | Zidio Development | Sep 2025 - Nov 2025 |
-| Campus Ambassador | Repository | Jun 2025 - Nov 2025 |
-| Data Science and Analytics Intern | Vital Skills | Jun 2025 |
 
 **Highlights**
 - Helped grow and engage Builder Base's community of 4,500+ builders, running events and partnerships across Web3 ecosystems.
 - Top 5 performer in HackQuest Co-Learning Camps 19 and 20.
 - Led go-to-market, outbound and product-marketing work for an AI workplace-collaboration product at MelpApp.
-- Represented the Stellar ecosystem in India through education, content and developer onboarding.
 
 ---
 
