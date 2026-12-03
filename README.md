@@ -55,6 +55,16 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
 ---
 
+# Bug bounty and security research
+
+| Repository | Program | Scope |
+| :--- | :--- | :--- |
+| [DreamDex-Findings](https://github.com/rohan911438/DreamDex-Findings) | dreamDEX Perps Builder Bounty (DoraHacks), Feedback track | Independent review of dreamDEX perpetuals on Somnia testnet: contracts, SDK, indexer API and app. 26 findings, 7 of them major |
+| [AGONN](https://github.com/rohan911438/AGONN) | Delphi Agent Arena (Gensyn, DoraHacks) | End-to-end security and reliability audit of the Evidence API, SDK, on-chain contracts and subgraph, each finding with reproduction and fix. [Write-up on DEV](https://dev.to/roan911/five-things-to-fix-first-in-the-delphi-agent-arena-what-an-autonomous-agent-couldnt-do-2jd6) |
+| [AssemblyAI_Findings](https://github.com/rohan911438/AssemblyAI_Findings) | AssemblyAI Hack into Speech | Three validated defects in the Dictation API, each reproduced on two API keys with a one-command repro |
+
+---
+
 # Writing
 
 45 technical articles on [DEV](https://dev.to/roan911), covering Solana, Stellar, agentic AI and Web3 infrastructure.
