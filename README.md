@@ -119,33 +119,6 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
 ---
 
-# Merged Pull Requests
-
-# 229 merged PRs
-
-### 124 across 69 open-source repositories owned by others
-### 85 in NUNDINA, my core build
-### 20 in my own projects
-
-## Major open-source contributions
-
-| Repository | Merged PRs |
-| :--- | :---: |
-| [Smartdevs17/SubTrackr](https://github.com/Smartdevs17/SubTrackr) | 5 |
-| [Pi-Defi-world/acbu-smart-contract](https://github.com/Pi-Defi-world/acbu-smart-contract) | 5 |
-| [Atharv777/CalliopeIDE](https://github.com/Atharv777/CalliopeIDE) | 5 |
-| [Xconfess/Xconfess](https://github.com/Xconfess/Xconfess) | 4 |
-| [Stellar-Grants/Stellar-Swap](https://github.com/Stellar-Grants/Stellar-Swap) | 4 |
-| [INVERSEARENA/inversearena-frontend](https://github.com/INVERSEARENA/inversearena-frontend) | 4 |
-| [Stellar-xcrow/StellarEscrow](https://github.com/Stellar-xcrow/StellarEscrow) | 3 |
-| [Stellar-Ecosystem/lodestar](https://github.com/Stellar-Ecosystem/lodestar) | 3 |
-| [StellaBridge/Bridge-Watch](https://github.com/StellaBridge/Bridge-Watch) | 3 |
-| [Pi-Defi-world/Wpi](https://github.com/Pi-Defi-world/Wpi) | 3 |
-| [mericcintosun/riskon](https://github.com/mericcintosun/riskon) | 3 |
-| [Akanimoh12/Stellar-Tipz](https://github.com/Akanimoh12/Stellar-Tipz) | 3 |
-
-Around 40 of the merged PRs are in Stellar and Soroban projects.
-
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohan911438&theme=github_dark" alt="GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohan911438&theme=github_dark" alt="GitHub profile details" />
