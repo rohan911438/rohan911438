@@ -1,4 +1,4 @@
-# Rohan Kumar
+<h1>Rohan Kumar</h1>
 
 **Web3 builder, developer-ecosystem and go-to-market engineer. Kolkata, India.**
 
@@ -8,15 +8,7 @@ I build blockchain and agentic-AI products, and I help technical products find t
 
 ---
 
-## Currently building
-
-**[NUNDINA Finance](https://nundina.xyz)** is the pricing, queue and risk-transfer engine for gated, NAV-priced private credit on Solana. It is eight Anchor programs (about 22,000 lines of Rust) covering sealed-bid batch auctions, a NAV mark engine, tokenized redemption-queue claims, a liquidation ladder and tranching, with compliance enforced through Token ACL and the Solana Attestation Service. Live on devnet, open source (MIT), upgrade authorities behind a Squads multisig.
-
-[Live app](https://nundina.xyz) · [Code](https://github.com/Srizdebnath/nundina) · [Demo video](https://youtu.be/Hk8LGH3vYk4) · [Write-up on DEV](https://dev.to/roan911/nundina-building-the-pricing-queue-and-risk-transfer-engine-for-gated-private-credit-on-solana-4l71) · [X](https://x.com/nundinafi)
-
----
-
-## Experience
+# Experience
 
 | Role | Organization | Period |
 | :--- | :--- | :--- |
@@ -40,7 +32,7 @@ I build blockchain and agentic-AI products, and I help technical products find t
 
 ---
 
-## Selected projects
+# Selected projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -63,21 +55,7 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
 ---
 
-## Hackathons
-
-I have won 11+ hackathons. Selected results:
-
-| Hackathon | Project | Result |
-| :--- | :--- | :--- |
-| AssemblyAI: Hack into Speech (Nov 2026) | [dictate-anywhere](https://github.com/rohan911438/dictate-anywhere) | Winner |
-| Forte Hacks by Flow (Nov 2025) | [CreatorStream](https://github.com/rohan911438/CreatorStream) | Prize winner |
-| Tatum x Walrus: Total Recall (Smart Agents for Real Life) | [Engram](https://github.com/rohan911438/Engram) | Agentic-track contender |
-
-Other hackathons I have built for: Colosseum Crypto World's Fair (NUNDINA Finance), HashKey Chain Horizon (Mumbai Edition), Monad Metropolis, HydraDB x Connectors, TigerGraph GraphRAG, AlgoBharat Hack Series 3.0, MetaMask Advanced Permissions, Forte Hacks by Flow, Graveyard Hackathon on Solana, QoreChain, Injective, Celo, Stellar and Story Protocol.
-
----
-
-## Community
+# Community
 
 - Builder Base: Community Relations Manager (APAC), previously Kolkata Lead
 - GDG on Campus GCECT: Blockchain Lead
@@ -87,7 +65,7 @@ Other hackathons I have built for: Colosseum Crypto World's Fair (NUNDINA Financ
 
 ---
 
-## Technical stack
+# Technical stack
 
 | Area | Tools |
 | :--- | :--- |
@@ -100,9 +78,32 @@ Other hackathons I have built for: Colosseum Crypto World's Fair (NUNDINA Financ
 
 ---
 
-## GitHub
+# Merged Pull Requests
 
-200+ merged pull requests across open-source and hackathon repositories.
+# 229 merged PRs
+
+### 124 across 69 open-source repositories owned by others
+### 85 in NUNDINA, my core build
+### 20 in my own projects
+
+## Major open-source contributions
+
+| Repository | Merged PRs |
+| :--- | :---: |
+| [Smartdevs17/SubTrackr](https://github.com/Smartdevs17/SubTrackr) | 5 |
+| [Pi-Defi-world/acbu-smart-contract](https://github.com/Pi-Defi-world/acbu-smart-contract) | 5 |
+| [Atharv777/CalliopeIDE](https://github.com/Atharv777/CalliopeIDE) | 5 |
+| [Xconfess/Xconfess](https://github.com/Xconfess/Xconfess) | 4 |
+| [Stellar-Grants/Stellar-Swap](https://github.com/Stellar-Grants/Stellar-Swap) | 4 |
+| [INVERSEARENA/inversearena-frontend](https://github.com/INVERSEARENA/inversearena-frontend) | 4 |
+| [Stellar-xcrow/StellarEscrow](https://github.com/Stellar-xcrow/StellarEscrow) | 3 |
+| [Stellar-Ecosystem/lodestar](https://github.com/Stellar-Ecosystem/lodestar) | 3 |
+| [StellaBridge/Bridge-Watch](https://github.com/StellaBridge/Bridge-Watch) | 3 |
+| [Pi-Defi-world/Wpi](https://github.com/Pi-Defi-world/Wpi) | 3 |
+| [mericcintosun/riskon](https://github.com/mericcintosun/riskon) | 3 |
+| [Akanimoh12/Stellar-Tipz](https://github.com/Akanimoh12/Stellar-Tipz) | 3 |
+
+Around 40 of the merged PRs are in Stellar and Soroban projects.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohan911438&theme=github_dark" alt="GitHub stats" />
@@ -111,7 +112,7 @@ Other hackathons I have built for: Colosseum Crypto World's Fair (NUNDINA Financ
 
 ---
 
-## Contact
+# Contact
 
 Open to collaborations in Web3 developer relations, ecosystem growth and go-to-market for technical products.
 
