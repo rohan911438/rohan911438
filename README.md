@@ -73,7 +73,6 @@ More on my [repositories](https://github.com/rohan911438?tab=repositories).
 
 ## Build write-ups
 
-- [NUNDINA: Building the Pricing, Queue and Risk-Transfer Engine for Gated Private Credit on Solana](https://dev.to/roan911/nundina-building-the-pricing-queue-and-risk-transfer-engine-for-gated-private-credit-on-solana-4l71)
 - [Five things to fix first in the Delphi Agent Arena: what an autonomous agent couldn't do](https://dev.to/roan911/five-things-to-fix-first-in-the-delphi-agent-arena-what-an-autonomous-agent-couldnt-do-2jd6)
 - [Your AI agent remembers everything. Can it prove any of it?](https://dev.to/roan911/your-ai-agent-remembers-everything-can-it-prove-any-of-it-51og)
 - [Building an Agentic Fraud Investigation Agent with TigerGraph](https://dev.to/roan911/building-an-agentic-fraud-investigation-agent-with-tigergraph-aec)
